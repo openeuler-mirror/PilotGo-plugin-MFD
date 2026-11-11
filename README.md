@@ -185,7 +185,7 @@ sudo dnf install bcc
 ## 克隆仓库
 在openeuler环境下和Ubuntu环境下类似，这里介绍的是openeuler环境下如何使用内存碎片化工具。
 
-通过`git clone git@gitee.com:gyxforeveryoung/PilotGo-plugin-MFD.git`克隆项目代码到本地，进入到PilotGo-plugin-MFD文件夹中。
+通过`git clone https://atomgit.com/openeuler/PilotGo-plugin-MFD.git`克隆项目代码到本地，进入到PilotGo-plugin-MFD文件夹中。
 
 
 ## 代码架构

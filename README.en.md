@@ -189,7 +189,7 @@ In the OpenEuler environment, the process is similar to that in Ubuntu. Here’s
 Clone the project code to your local machine using:
 
 ```
-git clone git@gitee.com:gyxforeveryoung/PilotGo-plugin-MFD.git
+git clone https://atomgit.com/openeuler/PilotGo-plugin-MFD.git
 ```
 Then, navigate into the PilotGo-plugin-MFD directory.
 

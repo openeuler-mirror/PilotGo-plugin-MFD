@@ -1,3 +1,4 @@
+[English](./README.en.md) | 简体中文
 # PilotGo-plugin-MFD
 
 ## 项目简介
